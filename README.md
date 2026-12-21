@@ -13,8 +13,8 @@
 
 - **Safeguarded Internal Python CLI Tooling:** Versioned suites comparing, copying, and validating product configuration across test and production—with dry-run modes, up-front business-rule checks, batched Oracle SQL queries, and auto-generated rollback SQL.
 - **Infrastructure as Code & Operations:** Secure partner file-transfer infrastructure (Terraform, YAML, AWS, SFTP/PGP) managed via peer-reviewed merge requests, paired with internal operations dashboards.
-- **AI-Assisted Engineering Workflows:** Scheduled Python automations that trigger AI-assisted SQL review packages on Jira peer-review tickets and notify reviewers via Slack, plus parallel agent scouting & validation pipelines.
-- **Full-Stack Web & Native Apple Apps:** Shipping responsive React/TypeScript analytics tools, Playwright automation suites, and native SwiftUI/watchOS apps outside enterprise fintech.
+- **AI-Assisted Engineering Workflows:** Scheduled Python automations that trigger AI-assisted SQL review packages on Jira peer-review tickets and notify reviewers via Slack, plus multimodal Gemini Vision apps and parallel agent scouting pipelines.
+- **Cross-Platform Web & Native Mobile Apps:** Shipping responsive React/TypeScript analytics tools, Playwright automation suites, native iOS apps (SwiftUI, SwiftData, WidgetKit, HealthKit, StoreKit 2), and native Android apps (Kotlin, Jetpack Compose, Glance, Health Connect).
 
 ---
 
@@ -23,18 +23,20 @@
 | Project | Stack | Highlights | Links |
 | :--- | :--- | :--- | :--- |
 | **Peer Review Bot & Slack Relay** | `Python Stdlib` `CLI` `Slack` `CI` `gitleaks` | Zero-dependency unattended peer-review CLI & decoupled JSONL-outbox Slack relay with single-instance locking, separated reviewed-vs-notified state, collision-safe archival, global `--dry-run`, `--baseline`, `--check`, and cross-OS localhost HTTP server E2E tests. | [Code](https://github.com/vicks1981/peer-review-bot) · [v0.1.0](https://github.com/vicks1981/peer-review-bot/releases/tag/v0.1.0) |
-| **HourlyFitness** | `SwiftUI` `SwiftData` `Swift Charts` `Watch Actions` | Native iOS 17+ micro-workout scheduler with interactive Apple Watch & iPhone **Done** & **Roll Again** notification actions, streak tracking, pause-for-today controls, and nightly progress summaries. | [Code](https://github.com/vicks1981/HourlyFitness) |
-| **NCAA Soccer Recruiting & Roster Scout** | `React` `TypeScript` `Python` `CI` `AI Agents` | Recruiting intelligence dashboard covering **126 audited NCAA D1/D2/D3 programs** across 7 states (PA, NJ, DE, MD, VA, NC, SC) with compliance tracking, ID Camps/Budget, Private Gist Cloud Sync, CI-gated tests, and automated GK roster scouting. | [Live Demo](https://vicks1981.github.io/soccerRecruit/?demo=true) · [Code](https://github.com/vicks1981/soccerRecruit) |
+| **HourlyFitness (iOS)** | `SwiftUI` `SwiftData` `WidgetKit` `HealthKit` `StoreKit 2` | Modular iOS 17+ micro-workout app (v1.2) with Apple Watch & iPhone **Done** / **Roll Again** background actions, Home & Lock Screen widgets via App Group sync, consolidated daily HealthKit workouts, custom exercises, weekday schedules, Swift Charts, and `XCTest`. | [Code](https://github.com/vicks1981/HourlyFitness) |
+| **HourlyFitness (Android)** | `Kotlin` `Jetpack Compose` `Glance` `Health Connect` `Play Billing 8` | Native Material 3 Android companion featuring one-tap notification & Wear OS actions, real-time Jetpack Glance widgets, consolidated daily Health Connect sync, Google Play Billing 8.0.0, local SQLite storage, and JUnit CI. | [Code](https://github.com/vicks1981/HourlyFitness-Android) |
+| **ClassSpark** | `SwiftUI` `SwiftData` `WidgetKit` `Watch Actions` | Native iOS 17+ first-grade classroom prompt app with 30 zero-prep sparks, read-aloud Teacher Prompt Cards & haptic timers, interactive Watch/iPhone notifications, weekend-aware school-day streaks, Home/Lock Screen widgets, and shareable offline `.classspark` packs. | [Code](https://github.com/vicks1981/classSpark) |
+| **NCAA Soccer Recruiting & Roster Scout** | `React` `TypeScript` `Python` `CI` `AI Agents` | Recruiting intelligence dashboard covering **126 audited NCAA D1/D2/D3 programs** across 7 states with separated D1/D2/D3 compliance rules, international cap tracking, 2027 Mid-Atlantic ID camps & budgeting, Private Gist Cloud Sync, CI-gated tests, and automated GK roster scouting. | [Live Demo](https://vicks1981.github.io/soccerRecruit/?demo=true) · [Code](https://github.com/vicks1981/soccerRecruit) |
 | **Law School Choice & ABA 509 Simulator** | `React` `TypeScript` `Python CLI` `CI` | Interactive 60-school ABA Standard 509 admissions & merit aid simulator with real-time LSAT/GPA modeling, 3-year debt & Public Interest LRAP/PSLF comparisons, 4-school outcome matrix, zero-backend Cloud Sync, and CI-verified test suites. | [Live Demo](https://vicks1981.github.io/lawSchoolChoice/?demo=true) · [Code](https://github.com/vicks1981/lawSchoolChoice) |
-| **DVC Vacation & Points Automation Suite** | `Python` `Playwright` `Flask` `CI` | Headless Playwright automation toolkit & local web dashboard with interactive 2FA interception, persistent session state, unit-tested 11/7-month booking window calculators, live multi-resort alerts, and automatic re-login handling. | [Code](https://github.com/vicks1981/DVC-App) |
+| **DVC Vacation & Points Automation Suite** | `Python` `Playwright` `Flask` `iMessage` `CI` | Headless Playwright automation toolkit & local web dashboard with interactive 2FA interception, room view/category filtering, unit-tested 11/7-month booking windows, live multi-resort alerts via iMessage & macOS notifications, web settings panel, and automatic re-login recovery. | [Code](https://github.com/vicks1981/DVC-App) |
 
 ---
 
 ### Core Stack
 
-- **Languages & Data:** Python, SQL / Oracle DB, TypeScript, Swift, Java, Bash
-- **Cloud, IaC & Tooling:** Terraform, YAML, AWS, SFTP / PGP, Jira & Slack APIs, AI Agents & Prompt Design, Git / CI/CD
-- **Web, Mobile & QA:** React, Tailwind CSS, SwiftUI / SwiftData / watchOS, Playwright, Android Espresso, ATDD, REST APIs
+- **Languages & Data:** Python, SQL / Oracle DB, SQLite, TypeScript, Swift, Kotlin, Java, Bash
+- **Cloud, IaC & AI Tooling:** Terraform, YAML, AWS, SFTP / PGP, Jira & Slack APIs, Gemini Vision API, AI Agents & Prompt Design, Git / CI/CD
+- **Web, Mobile & QA:** React, Tailwind CSS, SwiftUI / SwiftData / WidgetKit / HealthKit / StoreKit 2, Jetpack Compose / Glance / Health Connect / Play Billing, Playwright, Android Espresso, ATDD, REST APIs
 
 ---
 
